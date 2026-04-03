@@ -1,0 +1,1289 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  padding-left: 10%;
+  padding-top: 10%;
+}
+@media only screen and (max-width: 375px) {
+  header {
+    gap: 60%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+  /* burder menu */
+  .navigation {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 200px;
+    height: 100vh;
+    background: white;
+
+    transition: right 0.4s ease;
+
+    font-size: 30px;
+    padding-top: 10px;
+    padding-left: 10px;
+    line-height: 50px;
+    color: hsl(236, 13%, 42%);
+    margin-top: 100px;
+  }
+  .navigation ul li a {
+    color: hsl(236, 13%, 42%);
+  }
+  .navigation ul li a:hover {
+    color: black;
+  }
+  .navigation.active {
+    display: block;
+
+    right: 0;
+  }
+  .burger_icon {
+    cursor: pointer;
+  }
+
+  /* the_bright_future_of_web */
+
+  .the_bright_future_of_web img {
+    width: 92%;
+    margin-top: 30px;
+  }
+  .desktop_img {
+    display: none;
+  }
+  h1 {
+    width: 80%;
+    font-size: 35px;
+  }
+  .the_bright_future_of_web p {
+    color: hsl(236, 13%, 42%);
+    font-size: 12px;
+    width: 90%;
+    margin-top: 20px;
+    line-height: 20px;
+  }
+  .the_bright_future_of_web button {
+    padding: 10px 20px;
+    background-color: #f15d51;
+    border: 1px solid #f15d51;
+    margin-top: 30px;
+    font-weight: bolder;
+    cursor: pointer;
+    letter-spacing: 2px;
+  }
+
+  /* NEW section */
+
+  .NEW {
+    background-color: hsl(240, 100%, 5%);
+    width: 92%;
+    margin-top: 30px;
+    padding-left: 10%;
+    padding-top: 10%;
+    padding-bottom: 20px;
+  }
+  .NEW h2 {
+    color: hsl(35, 77%, 62%);
+  }
+  .NEW h3 {
+    color: white;
+    margin-top: 20px;
+    width: 90%;
+  }
+  .NEW p {
+    color: hsl(233, 8%, 79%);
+    margin-top: 10px;
+    font-weight: 200;
+    line-height: 25px;
+    font-size: 14px;
+    width: 90%;
+  }
+  .NEW hr {
+    margin-top: 20px;
+    width: 90%;
+  }
+
+  /* sec_01_02_03 section starts here */
+
+  .sec_01_02_03 {
+    margin-top: 50px;
+    width: 92%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-bottom: 30px;
+  }
+
+  .sec_01_img img {
+    width: 100px;
+  }
+  .sec_01 {
+    display: flex;
+    gap: 20px;
+  }
+  .sec_01_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_01_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 16px;
+  }
+  .sec_01_h2_h3_p p {
+    font-size: 12px;
+    width: 90%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+
+  .sec_02_img img {
+    width: 100px;
+  }
+  .sec_02 {
+    display: flex;
+    gap: 20px;
+  }
+  .sec_02_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_02_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 16px;
+  }
+  .sec_02_h2_h3_p p {
+    font-size: 12px;
+    width: 90%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+
+  .sec_03_img img {
+    width: 100px;
+  }
+  .sec_03 {
+    display: flex;
+    gap: 20px;
+  }
+  .sec_03_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_03_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 16px;
+  }
+  .sec_03_h2_h3_p p {
+    font-size: 12px;
+    width: 90%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+}
+
+@media only screen and (min-width: 376px) and (max-width: 768px) {
+  header {
+    gap: 70%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+  /* burder menu */
+  .navigation {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 300px;
+    height: 100vh;
+    background: white;
+
+    transition: right 0.4s ease;
+
+    font-size: 30px;
+    padding-top: 10px;
+    padding-left: 30px;
+    line-height: 50px;
+    color: hsl(236, 13%, 42%);
+    margin-top: 130px;
+  }
+  .navigation ul li a {
+    color: hsl(236, 13%, 42%);
+  }
+  .navigation ul li a:hover {
+    color: black;
+  }
+  .navigation.active {
+    display: block;
+
+    right: 0;
+  }
+  .burger_icon {
+    cursor: pointer;
+  }
+
+  /* the_bright_future_of_web */
+
+  .the_bright_future_of_web img {
+    width: 92%;
+    margin-top: 30px;
+  }
+  .desktop_img {
+    display: none;
+  }
+  h1 {
+    width: 80%;
+    font-size: 35px;
+  }
+  .the_bright_future_of_web p {
+    color: hsl(236, 13%, 42%);
+    font-size: 12px;
+    width: 90%;
+    margin-top: 20px;
+    line-height: 20px;
+  }
+  .the_bright_future_of_web button {
+    padding: 10px 20px;
+    background-color: #f15d51;
+    border: 1px solid #f15d51;
+    margin-top: 30px;
+    font-weight: bolder;
+    cursor: pointer;
+    letter-spacing: 2px;
+  }
+
+  /* NEW section */
+
+  .NEW {
+    background-color: hsl(240, 100%, 5%);
+    width: 92%;
+    margin-top: 30px;
+    padding-left: 10%;
+    padding-top: 10%;
+    padding-bottom: 20px;
+  }
+  .NEW h2 {
+    color: hsl(35, 77%, 62%);
+  }
+  .NEW h3 {
+    color: white;
+    margin-top: 20px;
+    width: 90%;
+  }
+  .NEW p {
+    color: hsl(233, 8%, 79%);
+    margin-top: 10px;
+    font-weight: 200;
+    line-height: 25px;
+    font-size: 14px;
+    width: 90%;
+  }
+  .NEW hr {
+    margin-top: 20px;
+    width: 90%;
+  }
+
+  /* sec_01_02_03 section starts here */
+
+  .sec_01_02_03 {
+    margin-top: 50px;
+    width: 92%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-bottom: 30px;
+  }
+
+  .sec_01_img img {
+    width: 100px;
+  }
+  .sec_01 {
+    display: flex;
+    gap: 20px;
+  }
+  .sec_01_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_01_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 16px;
+  }
+  .sec_01_h2_h3_p p {
+    font-size: 12px;
+    width: 90%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+
+  .sec_02_img img {
+    width: 100px;
+  }
+  .sec_02 {
+    display: flex;
+    gap: 20px;
+  }
+  .sec_02_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_02_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 16px;
+  }
+  .sec_02_h2_h3_p p {
+    font-size: 12px;
+    width: 90%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+
+  .sec_03_img img {
+    width: 100px;
+  }
+  .sec_03 {
+    display: flex;
+    gap: 20px;
+  }
+  .sec_03_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_03_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 16px;
+  }
+  .sec_03_h2_h3_p p {
+    font-size: 12px;
+    width: 90%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+}
+
+@media only screen and (min-width: 769px) and (max-width: 900px) {
+  header {
+    gap: 70%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+  /* burder menu */
+  .navigation {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 400px;
+    height: 100vh;
+    background: white;
+
+    transition: right 0.4s ease;
+
+    font-size: 30px;
+    padding-top: 10px;
+    padding-left: 60px;
+    line-height: 50px;
+    color: hsl(236, 13%, 42%);
+    margin-top: 130px;
+  }
+  .navigation ul li a {
+    color: hsl(236, 13%, 42%);
+  }
+  .navigation ul li a:hover {
+    color: black;
+  }
+  .navigation.active {
+    display: block;
+
+    right: 0;
+  }
+  .burger_icon {
+    cursor: pointer;
+  }
+
+  /* the_bright_future_of_web */
+
+  .the_bright_future_of_web img {
+    width: 92%;
+    margin-top: 30px;
+  }
+  .desktop_img {
+    display: none;
+  }
+  h1 {
+    width: 80%;
+    font-size: 35px;
+  }
+  .the_bright_future_of_web p {
+    color: hsl(236, 13%, 42%);
+    font-size: 12px;
+    width: 90%;
+    margin-top: 20px;
+    line-height: 20px;
+  }
+  .the_bright_future_of_web button {
+    padding: 10px 20px;
+    background-color: #f15d51;
+    border: 1px solid #f15d51;
+    margin-top: 30px;
+    font-weight: bolder;
+    cursor: pointer;
+    letter-spacing: 2px;
+  }
+
+  /* NEW section */
+
+  .NEW {
+    background-color: hsl(240, 100%, 5%);
+    width: 92%;
+    margin-top: 30px;
+    padding-left: 10%;
+    padding-top: 10%;
+    padding-bottom: 20px;
+  }
+  .NEW h2 {
+    color: hsl(35, 77%, 62%);
+  }
+  .NEW h3 {
+    color: white;
+    margin-top: 20px;
+    width: 90%;
+  }
+  .NEW p {
+    color: hsl(233, 8%, 79%);
+    margin-top: 10px;
+    font-weight: 200;
+    line-height: 25px;
+    font-size: 14px;
+    width: 90%;
+  }
+  .NEW hr {
+    margin-top: 20px;
+    width: 90%;
+  }
+
+  /* sec_01_02_03 section starts here */
+
+  .sec_01_02_03 {
+    margin-top: 50px;
+    width: 92%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-bottom: 30px;
+  }
+
+  .sec_01_img img {
+    width: 100px;
+  }
+  .sec_01 {
+    display: flex;
+    gap: 20px;
+  }
+  .sec_01_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_01_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 16px;
+  }
+  .sec_01_h2_h3_p p {
+    font-size: 12px;
+    width: 120%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+
+  .sec_02_img img {
+    width: 100px;
+  }
+  .sec_02 {
+    display: flex;
+    gap: 20px;
+  }
+  .sec_02_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_02_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 16px;
+  }
+  .sec_02_h2_h3_p p {
+    font-size: 12px;
+    width: 120%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+
+  .sec_03_img img {
+    width: 100px;
+  }
+  .sec_03 {
+    display: flex;
+    gap: 20px;
+  }
+  .sec_03_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_03_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 16px;
+  }
+  .sec_03_h2_h3_p p {
+    font-size: 12px;
+    width: 120%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+}
+
+@media only screen and (min-width: 901px) and (max-width: 1024px) {
+  .burger_icon {
+    display: none;
+  }
+  nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 10%;
+    color: hsl(236, 13%, 42%);
+    font-weight: 600;
+  }
+  nav ul li {
+    cursor: pointer;
+  }
+  .navigation ul li a {
+    color: hsl(236, 13%, 42%);
+  }
+  .navigation ul li a:hover {
+    color: black;
+  }
+  nav ul li:hover {
+    color: black;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 350px;
+  }
+
+  /* the bright future of web section */
+  .mobile_img {
+    display: none;
+  }
+  .desktop_img {
+    width: 470px;
+  }
+  .the_bright_future_of_web {
+    margin-top: 50px;
+  }
+
+  .the_bright_future_of_web h1 {
+    width: 20%;
+    margin-top: 30px;
+    font-size: 35px;
+    line-height: 50px;
+  }
+
+  .the_bright_future_of_web p {
+    width: 25%;
+    margin-left: 25%;
+    font-size: 12px;
+    margin-top: -140px;
+    color: hsl(236, 13%, 42%);
+  }
+  .the_bright_future_of_web button {
+    margin-left: 25%;
+    margin-top: 30px;
+
+    padding: 10px 20px;
+    background-color: #f15d51;
+    border: 1px solid #f15d51;
+
+    font-weight: bolder;
+    cursor: pointer;
+    letter-spacing: 2px;
+  }
+  .the_bright_future_of_web button:hover {
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+    transition: 0.2s;
+  }
+
+  /* NEW section */
+
+  .NEW {
+    background-color: hsl(240, 100%, 5%);
+    width: 35%;
+    margin-left: 55%;
+    padding-left: 2%;
+    padding-top: 2%;
+    padding-bottom: 15px;
+    margin-top: -375px;
+  }
+  .NEW h2 {
+    color: hsl(35, 77%, 62%);
+  }
+  .NEW h3 {
+    color: white;
+    margin-top: 15px;
+    width: 90%;
+  }
+  .NEW p {
+    color: hsl(233, 8%, 79%);
+    margin-top: 10px;
+    font-weight: 200;
+    line-height: 25px;
+    font-size: 14px;
+    width: 90%;
+  }
+  .NEW hr {
+    margin-top: 10px;
+    width: 90%;
+  }
+
+  /* 01_02_03 section starts here */
+
+  .sec_01_02_03 {
+    margin-top: 50px;
+    width: 92%;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    padding-bottom: 30px;
+  }
+
+  .sec_01_img img {
+    width: 100px;
+  }
+  .sec_01 {
+    display: flex;
+    gap: 20px;
+  }
+
+  .sec_01_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_01_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 14px;
+  }
+  .sec_01_h2_h3_p p {
+    font-size: 10px;
+    width: 100%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+
+  .sec_02_img img {
+    width: 100px;
+  }
+  .sec_02 {
+    display: flex;
+    gap: 20px;
+  }
+  .sec_02_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_02_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 12px;
+  }
+  .sec_02_h2_h3_p p {
+    font-size: 10px;
+    width: 120%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+
+  .sec_03_img img {
+    width: 100px;
+  }
+  .sec_03 {
+    display: flex;
+    gap: 20px;
+  }
+  .sec_03_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_03_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 12px;
+    width: 92%;
+  }
+  .sec_03_h2_h3_p p {
+    font-size: 10px;
+    width: 90%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+}
+
+@media only screen and (min-width: 1025px) and (max-width: 1280px) {
+  .burger_icon {
+    display: none;
+  }
+  nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 20%;
+    color: hsl(236, 13%, 42%);
+    font-weight: 600;
+  }
+  nav ul li {
+    cursor: pointer;
+  }
+  .navigation ul li a {
+    color: hsl(236, 13%, 42%);
+  }
+  .navigation ul li a:hover {
+    color: black;
+  }
+  nav ul li:hover {
+    color: black;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 450px;
+  }
+
+  /* the bright future of web section */
+  .mobile_img {
+    display: none;
+  }
+  .desktop_img {
+    width: 570px;
+  }
+  .the_bright_future_of_web {
+    margin-top: 50px;
+  }
+
+  .the_bright_future_of_web h1 {
+    width: 20%;
+    margin-top: 30px;
+    font-size: 35px;
+    line-height: 50px;
+  }
+
+  .the_bright_future_of_web p {
+    width: 25%;
+    margin-left: 25%;
+    font-size: 12px;
+    margin-top: -140px;
+    color: hsl(236, 13%, 42%);
+  }
+  .the_bright_future_of_web button {
+    margin-left: 25%;
+    margin-top: 30px;
+
+    padding: 10px 20px;
+    background-color: #f15d51;
+    border: 1px solid #f15d51;
+
+    font-weight: bolder;
+    cursor: pointer;
+    letter-spacing: 2px;
+  }
+  .the_bright_future_of_web button:hover {
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+    transition: 0.2s;
+  }
+
+  /* NEW section */
+
+  .NEW {
+    background-color: hsl(240, 100%, 5%);
+    width: 35%;
+    margin-left: 55%;
+    padding-left: 2%;
+    padding-top: 2%;
+    padding-bottom: 55px;
+    margin-top: -400px;
+  }
+  .NEW h2 {
+    color: hsl(35, 77%, 62%);
+  }
+  .NEW h3 {
+    color: white;
+    margin-top: 15px;
+    width: 90%;
+  }
+  .NEW p {
+    color: hsl(233, 8%, 79%);
+    margin-top: 10px;
+    font-weight: 200;
+    line-height: 25px;
+    font-size: 14px;
+    width: 90%;
+  }
+  .NEW hr {
+    margin-top: 10px;
+    width: 90%;
+  }
+
+  /* 01_02_03 section starts here */
+
+  .sec_01_02_03 {
+    margin-top: 50px;
+    width: 92%;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    padding-bottom: 30px;
+  }
+
+  .sec_01_img img {
+    width: 100px;
+  }
+  .sec_01 {
+    display: flex;
+    gap: 20px;
+  }
+
+  .sec_01_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_01_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 14px;
+  }
+  .sec_01_h2_h3_p p {
+    font-size: 10px;
+    width: 100%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+
+  .sec_02_img img {
+    width: 100px;
+  }
+  .sec_02 {
+    display: flex;
+    gap: 20px;
+  }
+  .sec_02_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_02_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 12px;
+  }
+  .sec_02_h2_h3_p p {
+    font-size: 10px;
+    width: 120%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+
+  .sec_03_img img {
+    width: 100px;
+  }
+  .sec_03 {
+    display: flex;
+    gap: 20px;
+  }
+  .sec_03_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_03_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 12px;
+    width: 92%;
+  }
+  .sec_03_h2_h3_p p {
+    font-size: 10px;
+    width: 90%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+}
+
+@media only screen and (min-width: 1281px) and (max-width: 1440px) {
+  body {
+    margin-top: -100px;
+  }
+  .burger_icon {
+    display: none;
+  }
+  nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 30%;
+    color: hsl(236, 13%, 42%);
+    font-weight: 600;
+  }
+  nav ul li {
+    cursor: pointer;
+  }
+  nav ul li:hover {
+    color: black;
+  }
+  .navigation ul li a {
+    color: hsl(236, 13%, 42%);
+  }
+  .navigation ul li a:hover {
+    color: black;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 450px;
+  }
+
+  /* the bright future of web section */
+  .mobile_img {
+    display: none;
+  }
+  .desktop_img {
+    width: 670px;
+  }
+  .the_bright_future_of_web {
+    margin-top: 50px;
+  }
+
+  .the_bright_future_of_web h1 {
+    width: 20%;
+    margin-top: 30px;
+    font-size: 35px;
+    line-height: 50px;
+  }
+
+  .the_bright_future_of_web p {
+    width: 25%;
+    margin-left: 25%;
+    font-size: 12px;
+    margin-top: -140px;
+    color: hsl(236, 13%, 42%);
+  }
+  .the_bright_future_of_web button {
+    margin-left: 25%;
+    margin-top: 30px;
+
+    padding: 10px 20px;
+    background-color: #f15d51;
+    border: 1px solid #f15d51;
+
+    font-weight: bolder;
+    cursor: pointer;
+    letter-spacing: 2px;
+  }
+  .the_bright_future_of_web button:hover {
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+    transition: 0.2s;
+  }
+
+  /* NEW section */
+
+  .NEW {
+    background-color: hsl(240, 100%, 5%);
+    width: 35%;
+    margin-left: 55%;
+    padding-left: 2%;
+    padding-top: 5%;
+    padding-bottom: 55px;
+    margin-top: -440px;
+    height: 450px;
+  }
+  .NEW h2 {
+    color: hsl(35, 77%, 62%);
+  }
+  .NEW h3 {
+    color: white;
+    margin-top: 15px;
+    width: 90%;
+  }
+  .NEW p {
+    color: hsl(233, 8%, 79%);
+    margin-top: 10px;
+    font-weight: 200;
+    line-height: 25px;
+    font-size: 14px;
+    width: 90%;
+  }
+  .NEW hr {
+    margin-top: 10px;
+    width: 90%;
+  }
+
+  /* 01_02_03 section starts here */
+
+  .sec_01_02_03 {
+    margin-top: 50px;
+    width: 92%;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    padding-bottom: 30px;
+  }
+
+  .sec_01_img img {
+    width: 100px;
+  }
+  .sec_01 {
+    display: flex;
+    gap: 20px;
+  }
+
+  .sec_01_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_01_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 14px;
+  }
+  .sec_01_h2_h3_p p {
+    font-size: 10px;
+    width: 80%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+
+  .sec_02_img img {
+    width: 100px;
+  }
+  .sec_02 {
+    display: flex;
+    gap: 20px;
+  }
+  .sec_02_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_02_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 12px;
+  }
+  .sec_02_h2_h3_p p {
+    font-size: 10px;
+    width: 80%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+
+  .sec_03_img img {
+    width: 100px;
+  }
+  .sec_03 {
+    display: flex;
+    gap: 20px;
+  }
+  .sec_03_h2_h3_p h2 {
+    color: #f15d51;
+  }
+  .sec_03_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 12px;
+    width: 92%;
+  }
+  .sec_03_h2_h3_p p {
+    font-size: 10px;
+    width: 90%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+}
+
+@media only screen and (min-width: 1441px) and (max-width: 1940px) {
+  body {
+    margin-top: -150px;
+  }
+  .burger_icon {
+    display: none;
+  }
+  nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 20%;
+    color: hsl(236, 13%, 42%);
+    font-weight: 600;
+  }
+  nav ul li {
+    cursor: pointer;
+    font-size: 20px;
+  }
+  nav ul li:hover {
+    color: black;
+  }
+  .navigation ul li a {
+    color: hsl(236, 13%, 42%);
+  }
+  .navigation ul li a:hover {
+    color: black;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 810px;
+  }
+
+  /* the bright future of web section */
+  .mobile_img {
+    display: none;
+  }
+  .desktop_img {
+    width: 56%;
+  }
+  .the_bright_future_of_web {
+    margin-top: 50px;
+  }
+
+  .the_bright_future_of_web h1 {
+    width: 20%;
+    margin-top: 30px;
+    font-size: 50px;
+    line-height: 50px;
+  }
+
+  .the_bright_future_of_web p {
+    width: 25%;
+    margin-left: 25%;
+    font-size: 20px;
+    margin-top: -140px;
+    color: hsl(236, 13%, 42%);
+  }
+  .the_bright_future_of_web button {
+    margin-left: 25%;
+    margin-top: 30px;
+
+    padding: 20px 30px;
+    background-color: #f15d51;
+    border: 1px solid #f15d51;
+
+    font-weight: bolder;
+    cursor: pointer;
+    letter-spacing: 2px;
+  }
+  .the_bright_future_of_web button:hover {
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+    transition: 0.2s;
+  }
+
+  /* NEW section */
+
+  .NEW {
+    background-color: hsl(240, 100%, 5%);
+    width: 30%;
+    margin-left: 60%;
+    padding-left: 2%;
+    padding-top: 2%;
+    padding-bottom: 55px;
+    margin-top: -620px;
+    height: 650px;
+  }
+  .NEW h2 {
+    color: hsl(35, 77%, 62%);
+    font-size: 50px;
+  }
+  .NEW h3 {
+    color: white;
+    margin-top: 15px;
+    width: 90%;
+    font-size: 30px;
+  }
+  .NEW p {
+    color: hsl(233, 8%, 79%);
+    margin-top: 20px;
+    font-weight: 200;
+    line-height: 30px;
+    font-size: 25px;
+    width: 90%;
+  }
+  .NEW hr {
+    margin-top: 20px;
+    width: 90%;
+  }
+
+  /* 01_02_03 section starts here */
+
+  .sec_01_02_03 {
+    margin-top: 50px;
+    width: 92%;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    padding-bottom: 30px;
+  }
+
+  .sec_01_img img {
+    width: 200px;
+  }
+  .sec_01 {
+    display: flex;
+    gap: 20px;
+  }
+
+  .sec_01_h2_h3_p h2 {
+    color: #f15d51;
+    font-size: 50px;
+  }
+  .sec_01_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 25px;
+  }
+  .sec_01_h2_h3_p p {
+    font-size: 16px;
+    width: 80%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+
+  .sec_02_img img {
+    width: 200px;
+  }
+  .sec_02 {
+    display: flex;
+    gap: 20px;
+  }
+  .sec_02_h2_h3_p h2 {
+    color: #f15d51;
+    font-size: 50px;
+  }
+  .sec_02_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 25px;
+  }
+  .sec_02_h2_h3_p p {
+    font-size: 16px;
+    width: 80%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+
+  .sec_03_img img {
+    width: 200px;
+  }
+  .sec_03 {
+    display: flex;
+    gap: 20px;
+  }
+  .sec_03_h2_h3_p h2 {
+    color: #f15d51;
+    font-size: 50px;
+  }
+  .sec_03_h2_h3_p h3 {
+    margin-top: 10px;
+    font-size: 25px;
+    width: 92%;
+  }
+  .sec_03_h2_h3_p p {
+    font-size: 16px;
+    width: 90%;
+    margin-top: 10px;
+    line-height: 20px;
+  }
+}
